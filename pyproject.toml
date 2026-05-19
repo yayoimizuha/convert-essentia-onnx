@@ -1,0 +1,12 @@
+[project]
+name = "convert-essentia"
+version = "0.1.0"
+description = "Convert an Essentia TensorFlow classification head to ONNX"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "numpy<2",
+    "onnxruntime==1.18.1",
+    "tensorflow-cpu==2.15.1",
+    "tf2onnx==1.16.1",
+]
