@@ -5,8 +5,15 @@ description = "Convert an Essentia TensorFlow classification head to ONNX"
 readme = "README.md"
 requires-python = ">=3.10,<3.12"
 dependencies = [
+    "librosa==0.10.2.post1",
     "numpy<2",
+    "onnx==1.17.0",
     "onnxruntime==1.18.1",
+    "soundfile==0.12.1",
+]
+
+[project.optional-dependencies]
+convert = [
     "tensorflow-cpu==2.15.1",
     "tf2onnx==1.16.1",
 ]
